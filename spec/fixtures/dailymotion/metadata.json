@@ -1,0 +1,23 @@
+{
+  "id": "x5kesuj",
+  "title": "Office Christmas Party Review",
+  "duration": 187,
+  "created_time": 1493651285,
+  "owner": {"id": "x1xm8ri", "screenname": "Deadline"},
+  "posters": {
+    "60": "https://s1.dmcdn.net/v/small.jpg",
+    "720": "https://s1.dmcdn.net/v/large.jpg"
+  },
+  "qualities": {
+    "auto": [
+      {"type": "application/x-mpegURL", "url": "__BASE__/cdn/master.m3u8?sec=abc#cell=cf3"}
+    ],
+    "380": [
+      {"type": "video/mp4", "url": "__BASE__/cdn/H264-640x360/video.mp4#cell=cf3"}
+    ],
+    "720@60": [
+      {"type": "video/mp4", "url": "__BASE__/cdn/H264-1280x720-60/video.mp4"},
+      {"type": "application/vnd.lumberjack.manifest", "url": "__BASE__/cdn/lumberjack"}
+    ]
+  }
+}

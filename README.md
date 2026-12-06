@@ -26,6 +26,7 @@ Current site extractors:
 - Spotify track lookup through YouTube
 - Bandcamp
 - Rumble
+- Dailymotion videos
 - SoundCloud tracks and sets
 - Mixcloud cloudcasts, user lists, and playlists
 - Odysee and LBRY claims

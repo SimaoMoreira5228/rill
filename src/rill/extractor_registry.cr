@@ -4,6 +4,7 @@ require "./errors"
 require "./extractor"
 require "./extractors/bandcamp"
 require "./extractors/dash"
+require "./extractors/dailymotion"
 require "./extractors/direct_media"
 require "./extractors/generic"
 require "./extractors/hls"
@@ -35,6 +36,7 @@ module Rill
       registry.register(Extractors::Spotify)
       registry.register(Extractors::Bandcamp)
       registry.register(Extractors::Rumble)
+      registry.register(Extractors::Dailymotion)
       registry.register(Extractors::SoundCloud)
       registry.register(Extractors::Mixcloud)
       registry.register(Extractors::Odysee)
