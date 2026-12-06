@@ -1,3 +1,3 @@
 module Rill
-  VERSION = "2026.11.25"
+  VERSION = "2026.12.1"
 end
