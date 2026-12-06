@@ -32,6 +32,7 @@ Current site extractors:
 - Odysee and LBRY claims
 - Twitch clips, VODs, and live streams
 - Vimeo public videos
+- X/Twitter post videos and GIFs
 
 HLS, DASH, M3U playlists, and direct media URLs are handled without a site extractor.
 

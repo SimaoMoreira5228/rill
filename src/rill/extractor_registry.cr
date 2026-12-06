@@ -17,6 +17,7 @@ require "./extractors/peer_tube"
 require "./extractors/rumble"
 require "./extractors/soundcloud"
 require "./extractors/spotify"
+require "./extractors/twitter"
 require "./extractors/twitch_clip"
 require "./extractors/twitch_live"
 require "./extractors/twitch_vod"
@@ -38,6 +39,7 @@ module Rill
       registry.register(Extractors::Bandcamp)
       registry.register(Extractors::Rumble)
       registry.register(Extractors::Dailymotion)
+      registry.register(Extractors::Twitter)
       registry.register(Extractors::SoundCloud)
       registry.register(Extractors::Mixcloud)
       registry.register(Extractors::Odysee)

@@ -1,0 +1,8 @@
+{
+  "__typename": "Tweet",
+  "text": "Only a picture",
+  "user": {"name": "Photographer", "screen_name": "photog"},
+  "mediaDetails": [
+    {"type": "photo", "media_url_https": "https://pbs.twimg.com/media/pic.jpg"}
+  ]
+}
