@@ -27,6 +27,7 @@ Current site extractors:
 - Bandcamp
 - Rumble
 - Dailymotion videos
+- TikTok videos and short links
 - SoundCloud tracks and sets
 - Mixcloud cloudcasts, user lists, and playlists
 - Odysee and LBRY claims
