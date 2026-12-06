@@ -31,6 +31,7 @@ Current site extractors:
 - Mixcloud cloudcasts, user lists, and playlists
 - Odysee and LBRY claims
 - Twitch clips, VODs, and live streams
+- Vimeo public videos
 
 HLS, DASH, M3U playlists, and direct media URLs are handled without a site extractor.
 

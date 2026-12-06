@@ -20,6 +20,7 @@ require "./extractors/spotify"
 require "./extractors/twitch_clip"
 require "./extractors/twitch_live"
 require "./extractors/twitch_vod"
+require "./extractors/vimeo"
 require "./extractors/youtube"
 require "./http_client"
 require "./playlist"
@@ -40,6 +41,7 @@ module Rill
       registry.register(Extractors::SoundCloud)
       registry.register(Extractors::Mixcloud)
       registry.register(Extractors::Odysee)
+      registry.register(Extractors::Vimeo)
       registry.register(Extractors::TwitchClip)
       registry.register(Extractors::TwitchVod)
       registry.register(Extractors::TwitchLive)

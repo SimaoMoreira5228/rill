@@ -1,0 +1,36 @@
+{
+  "view": 1,
+  "video": {
+    "id": 56015672,
+    "title": "youtube-dl test video - ♥★ \"'幾行最強 ä",
+    "duration": 10,
+    "owner": {"name": "Filippo Valsorda", "url": "https://vimeo.com/user7108434"},
+    "thumbs": {
+      "640": "https://i.vimeocdn.com/video/440665496-640.jpg",
+      "1280": "https://i.vimeocdn.com/video/440665496-1280.jpg",
+      "base": "https://i.vimeocdn.com/video/440665496"
+    },
+    "thumbnail_url": "https://i.vimeocdn.com/video/440665496-small.jpg"
+  },
+  "request": {
+    "files": {
+      "progressive": [
+        {"quality": "360p", "url": "https://vod.example.com/360.mp4", "width": 640, "height": 360, "fps": 25, "bitrate": 800},
+        {"quality": "720p", "url": "https://vod.example.com/720.mp4", "width": 1280, "height": 720, "fps": 25, "bitrate": 2500},
+        {"quality": "720p", "url": "https://vod.example.com/720b.mp4", "width": 1280, "height": 720},
+        {"quality": "bad"}
+      ],
+      "hls": {
+        "cdns": {
+          "akfire_interconnect_quic": {"url": "https://vod.example.com/hls/playlist.m3u8"},
+          "fastly_skyfire": {"url": "https://vod2.example.com/hls/playlist.m3u8"}
+        }
+      },
+      "dash": {
+        "cdns": {
+          "akfire_interconnect_quic": {"url": "https://vod.example.com/dash/master.json?query_string_ranges=1"}
+        }
+      }
+    }
+  }
+}
